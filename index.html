@@ -1,0 +1,619 @@
+    <!DOCTYPE html>
+   NPM
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Nexus Events Company</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* GENERAL STYLING */
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: #333;
+        }
+
+        /* NAVIGATION BAR */
+
+        nav {
+            background-color: darkblue;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 25px;
+        }
+
+        nav h2 span {
+            color: orange;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* HOME SECTION */
+
+        .home {
+            background-image:
+            linear-gradient(rgba(0,0,50,0.65), rgba(0,0,50,0.65)),
+            url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1200");
+
+            background-size: cover;
+            background-position: center;
+            height: 420px;
+            text-align: center;
+            color: white;
+            padding: 80px 20px 20px;
+        }
+
+        .home h1 {
+            font-size: 42px;
+            margin-top: 70px;
+        }
+
+        .home h1 span {
+            color: orange;
+        }
+
+        .home p {
+            font-size: 18px;
+        }
+
+        .home a {
+            background-color: orange;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        .home a:hover {
+            background-color: white;
+            color: darkblue;
+        }
+
+        /* ABOUT SECTION */
+
+        .about {
+            padding: 40px;
+            text-align: center;
+            background-color: white;
+        }
+
+        .about h2 {
+            color: darkblue;
+        }
+
+        .about img {
+            width: 80%;
+            max-width: 650px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* SERVICES SECTION */
+
+        .services {
+            background-color: #f2f2f2;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .services h2 {
+            color: darkblue;
+        }
+
+        .service-box {
+            background-color: white;
+            padding: 15px;
+            margin: 12px;
+            display: inline-block;
+            width: 280px;
+            vertical-align: top;
+            border-bottom: 4px solid orange;
+            border-radius: 8px;
+            text-align: left;
+        }
+
+        .service-box img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 7px;
+        }
+
+        .service-box h3 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        .service-box p {
+            line-height: 1.6;
+        }
+
+        /* GALLERY SECTION */
+
+        .gallery {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .gallery h2 {
+            color: darkblue;
+        }
+
+        .gallery img {
+            width: 280px;
+            height: 200px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 8px;
+        }
+
+        /* WHY CHOOSE US */
+
+        .why {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .why h2 span {
+            color: orange;
+        }
+
+        .why-box {
+            display: inline-block;
+            width: 250px;
+            padding: 15px;
+            margin: 10px;
+            background-color: #174b83;
+            border-radius: 8px;
+            vertical-align: top;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: darkblue;
+        }
+
+        .contact p {
+            font-size: 17px;
+        }
+
+        .contact a {
+            background-color: orange;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+            border-radius: 5px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: orange;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        footer a:hover {
+            color: orange;
+        }
+
+        /* MOBILE PHONE DISPLAY */
+
+        @media screen and (max-width: 600px) {
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+                font-size: 14px;
+            }
+
+            .home {
+                height: auto;
+                min-height: 380px;
+                padding: 35px 15px;
+            }
+
+            .home h1 {
+                font-size: 30px;
+                margin-top: 70px;
+            }
+
+            .about {
+                padding: 25px 15px;
+            }
+
+            .about img {
+                width: 100%;
+            }
+
+            .service-box {
+                width: 85%;
+                margin: 10px auto;
+            }
+
+            .gallery img {
+                width: 90%;
+                height: 200px;
+            }
+
+            .why-box {
+                width: 85%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <nav>
+
+        <h2>NEXUS <span>EVENTS COMPANY</span></h2>
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About Us</a>
+
+        <a href="#services">Services</a>
+
+        <a href="#gallery">Gallery</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <!-- HOME SECTION -->
+
+    <div class="home" id="home">
+
+        <h1>Welcome to <span>Nexus Events Company</span></h1>
+
+        <p>Creating Memorable Experiences</p>
+
+        <p>
+            Your trusted partner in graphics, photography,
+            videography, entertainment and catering services.
+        </p>
+
+        <a href="#services">Explore Our Services</a>
+
+    </div>
+
+    <!-- ABOUT US SECTION -->
+
+    <div class="about" id="about">
+
+        <h2>ABOUT US</h2>
+
+        <p>
+            Nexus Events Company is a creative and event service
+            company committed to providing quality and reliable
+            services to our clients.
+        </p>
+
+        <p>
+            We specialise in graphic design, photography,
+            videography, public address system services,
+            DJ entertainment and catering services.
+        </p>
+
+        <p>
+            Our goal is to bring ideas to life, capture special
+            moments and make every occasion memorable.
+        </p>
+
+    </div>
+
+    <!-- OUR SERVICES SECTION -->
+
+    <div class="services" id="services">
+
+        <h2>OUR SERVICES</h2>
+
+        <p>We provide a variety of services to meet your needs.</p>
+
+        <!-- GRAPHICS DESIGN -->
+
+        <div class="service-box">
+
+            <img src="Flyers.jpg" alt="Graphics Design">
+
+            <h3>Graphics Design</h3>
+
+            <p>
+                We offer creative graphic design and branding
+                services including:
+            </p>
+
+            <ul>
+                <li>Flyers</li>
+                <li>Brochures</li>
+                <li>Letterheads</li>
+                <li>Company profiles</li>
+                <li>Posters</li>
+                <li>Business cards</li>
+                <li>Banners</li>
+                <li>Book covers</li>
+            </ul>
+
+        </div>
+
+        <!-- PHOTOGRAPHY -->
+
+        <div class="service-box">
+
+            <img src="photography.jpg" alt="Photography">
+
+            <h3>Photography</h3>
+
+            <p>
+                We capture beautiful moments through
+                professional photography services.
+            </p>
+
+            <ul>
+                <li>Wedding photography</li>
+                <li>Birthday photography</li>
+                <li>Graduation photography</li>
+                <li>Funeral coverage</li>
+                <li>Corporate photography</li>
+                <li>Event coverage</li>
+            </ul>
+
+        </div>
+
+        <!-- VIDEOGRAPHY -->
+
+        <div class="service-box">
+
+            <img src="1126392556842903632.jpg" alt="Videography">
+
+            <h3>Videography</h3>
+
+            <p>
+                We produce quality videos and cover important
+                occasions and events.
+            </p>
+
+            <ul>
+                <li>Reels production</li>
+                <li>Music video shooting</li>
+                <li>Event coverage</li>
+                <li>Livestreaming</li>
+                <li>Corporate shoots</li>
+                <li>Weddings and dowry ceremonies</li>
+                <li>Funerals and birthdays</li>
+                <li>Graduations</li>
+            </ul>
+
+        </div>
+
+        <!-- PA SYSTEM -->
+
+        <div class="service-box">
+
+            <img src="1074530792348219448.jpg" alt="PA System">
+
+            <h3>PA System Services</h3>
+
+            <p>
+                We provide sound equipment and public address
+                services for different occasions.
+            </p>
+
+            <ul>
+                <li>Sound system setup</li>
+                <li>Speakers and microphones</li>
+                <li>Indoor sound services</li>
+                <li>Outdoor sound services</li>
+                <li>Conference sound services</li>
+            </ul>
+
+        </div>
+
+        <!-- DJ SERVICES -->
+
+        <div class="service-box">
+
+            <img src="835980749606640928.jpg" alt="DJ Services">
+
+            <h3>DJ Services</h3>
+
+            <p>
+                We provide entertainment and music services
+                to make your events lively and memorable.
+            </p>
+
+            <ul>
+                <li>Wedding DJ services</li>
+                <li>Birthday parties</li>
+                <li>Corporate events</li>
+                <li>Private functions</li>
+                <li>Music entertainment</li>
+            </ul>
+
+        </div>
+
+        <!-- CATERING SERVICES -->
+
+        <div class="service-box">
+
+            <img src="Food that Delights, Service that Excites - Catering Perfected!.jpg" alt="Catering Services">
+
+            <h3>Catering Services</h3>
+
+            <p>
+                We offer catering services for different
+                events and occasions.
+            </p>
+
+            <ul>
+                <li>Wedding catering</li>
+                <li>Birthday catering</li>
+                <li>Corporate catering</li>
+                <li>Private functions</li>
+                <li>Food and refreshments</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- GALLERY SECTION -->
+
+    <div class="gallery" id="gallery">
+
+        <h2>OUR GALLERY</h2>
+
+        <p>Some of our work and memorable moments.</p>
+
+        <img src="carring.jpg" alt="Our event">
+
+        <img src="photos.jpg" alt="Our photography">
+
+        <img src="wedding.jpg" alt="Our services">
+
+    </div>
+
+    <!-- WHY CHOOSE US SECTION -->
+
+    <div class="why">
+
+        <h2>WHY CHOOSE <span>NEXUS EVENTS?</span></h2>
+
+        <p>We are committed to making every experience count.</p>
+
+        <div class="why-box">
+
+            <h3>Quality Services</h3>
+
+            <p>
+                We focus on providing quality services
+                that meet our clients' expectations.
+            </p>
+
+        </div>
+
+        <div class="why-box">
+
+            <h3>Creativity</h3>
+
+            <p>
+                We bring fresh ideas and creativity
+                to every project and occasion.
+            </p>
+
+        </div>
+
+        <div class="why-box">
+
+            <h3>Reliability</h3>
+
+            <p>
+                We value our clients and are committed
+                to providing dependable services.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- CONTACT SECTION -->
+
+    <div class="contact" id="contact">
+
+        <h2>CONTACT US</h2>
+
+        <p>Are you planning an event or looking for creative services?</p>
+
+        <p>Get in touch with us today.</p>
+
+        <p><b>Phone:</b> 0792791508</p>
+
+        <p><b>Email:</b> nexusevents@gmail.com</p>
+
+        <p><b>Location:</b>Nairobi,Kenya Kenyatta Avenue HH TOWERS Ground floor </p>
+
+        <a href="https://wa.me/254792791508">
+            Contact Us on WhatsApp
+        </a>
+
+    </div>
+
+    <!-- FOOTER SECTION -->
+
+    <footer>
+
+        <h2>NEXUS <span>EVENTS COMPANY</span></h2>
+
+        <p>Creating Memorable Experiences.</p>
+
+        <p>Graphics | Photography | Videography | PA System | DJ | Catering</p>
+
+        <p>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </p>
+
+        <p>
+            Email: nexusevents@gmail.com
+        </p>
+
+        <p>
+            &copy; 2026 Nexus Events Company.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
